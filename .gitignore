@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# Local reference (not part of ReClaim SG app)
+frontend inspo/
+
 # Build
 dist/
 *.local
